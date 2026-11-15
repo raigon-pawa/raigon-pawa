@@ -24,14 +24,15 @@ raigon@pawa:~$ ./currently_running.sh
 
 ## 🛠️ Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Silicon River](https://myrig.app/) | The social network for PC builders — post your rig, log benchmarks, get rated, and follow other builders. Web and mobile apps, a hardware catalog, and moderation that blocks slurs but tolerates swearing at your airflow | Next.js · Flutter · Supabase · Cloudflare R2 · Vercel |
-| [NoBudget](https://github.com/raigon-pawa/NoBudget) | Personal budgeting app for Android and the web, entered by hand with no bank logins: accounts, spending, savings goals and buy-now-pay-later debts across 32 currencies, synced and usable offline. [Try it in a browser](https://nobudget.raigonpawa.dev/) | Flutter · Dart · Firebase |
-| [Codex](https://github.com/raigon-pawa/codex-bot) | Modular Discord bot with 31 slash commands: study tools, Claude-powered AI chat, music, moderation, XP levels. Runs hardened in Docker on a NAS | discord.py · Docker · Claude API · SQLite |
-| [ModSelector](https://github.com/raigon-pawa/ModSelector) | JavaFX GUI for bulk-downloading Minecraft mods from Modrinth, with live search and SHA-512 integrity checks | Java · JavaFX · Modrinth API |
-| [QRCodeAPI](https://github.com/raigon-pawa/QRCodeAPI) | QR code generator API written from scratch — PNG, SVG, ASCII and JSON output, rate-limited and open to anyone | Node · REST |
-| [PaugAI](https://paugai.com/) | Pay-as-you-go AI aggregator — one place for many models, priced per use. I help make it fast, fair, and friendly | AI · SaaS |
+| | Project | What it is | Stack |
+|:-:|---|---|---|
+| <img src="logos/silicon-river.png" alt="" width="20" height="20"> | [Silicon River](https://myrig.app/) | The social network for PC builders — post your rig, log benchmarks, get rated, and follow other builders. Web and mobile apps, a hardware catalog, and moderation that blocks slurs but tolerates swearing at your airflow | Next.js · Flutter · Supabase · Cloudflare R2 · Vercel |
+| <img src="https://raw.githubusercontent.com/raigon-pawa/NoBudget/main/docs/icon.svg" alt="" width="20" height="20"> | [NoBudget](https://github.com/raigon-pawa/NoBudget) | Personal budgeting app for Android and the web, entered by hand with no bank logins: accounts, spending, savings goals and buy-now-pay-later debts across 32 currencies, synced and usable offline. [Try it in a browser](https://nobudget.raigonpawa.dev/) | Flutter · Dart · Firebase |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raigon-pawa/tarn/main/docs/brand/logo-dark.svg"><img src="https://raw.githubusercontent.com/raigon-pawa/tarn/main/docs/brand/logo-light.svg" alt="" width="20" height="14"></picture> | [Tarn](https://github.com/raigon-pawa/tarn) | Small Proxmox-style manager for a single KVM/libvirt host on Alpine Linux: web UI, native GTK desktop app, noVNC console, snapshots and GPU passthrough with Looking Glass. [Try the live demo](https://raigon-pawa.github.io/tarn/) | Python · aiohttp · libvirt · KVM · GTK |
+| | [Codex](https://github.com/raigon-pawa/codex-bot) | Modular Discord bot with 31 slash commands: study tools, Claude-powered AI chat, music, moderation, XP levels. Runs hardened in Docker on a NAS | discord.py · Docker · Claude API · SQLite |
+| | [ModSelector](https://github.com/raigon-pawa/ModSelector) | JavaFX GUI for bulk-downloading Minecraft mods from Modrinth, with live search and SHA-512 integrity checks | Java · JavaFX · Modrinth API |
+| | [QRCodeAPI](https://github.com/raigon-pawa/QRCodeAPI) | QR code generator API written from scratch — PNG, SVG, ASCII and JSON output, rate-limited and open to anyone | Node · REST |
+| <img src="logos/paugai.svg" alt="" width="20" height="20"> | [PaugAI](https://paugai.com/) | Pay-as-you-go AI aggregator — one place for many models, priced per use. I help make it fast, fair, and friendly | AI · SaaS |
 
 ## 🧩 Skills
 
