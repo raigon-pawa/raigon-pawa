@@ -329,19 +329,37 @@ function run(cmd) {
 function print(text, className = "") {
   cliOut.appendChild(Object.assign(document.createElement("div"), { textContent: text, className }));
 }
+// up/down walk back through earlier commands, like a real shell; the half-typed line is kept as the newest entry
+const history = [];
+let histAt = 0, draft = "";
 function exec(raw) {
   const cmd = raw.trim().toLowerCase();
   if (!cmd) return;
+  if (history.at(-1) !== cmd && history.push(cmd) > 50) history.shift();
+  histAt = history.length;
   if (cmd === "clear") return cliOut.replaceChildren();
   print("$ " + cmd, "cmd-echo");
   print(run(cmd));
   while (cliOut.children.length > 40) cliOut.firstChild.remove();
   cliOut.scrollTop = cliOut.scrollHeight;
 }
+function recall(step) {
+  const to = histAt + step;
+  if (to < 0 || to > history.length) return;
+  if (histAt === history.length) draft = cliIn.value;
+  histAt = to;
+  cliIn.value = history[to] ?? draft;
+  cliIn.setSelectionRange(cliIn.value.length, cliIn.value.length);
+}
 cliIn.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+    e.preventDefault(); // the caret would otherwise jump to the start of the line
+    return recall(e.key === "ArrowUp" ? -1 : 1);
+  }
   if (e.key !== "Enter") return;
   exec(cliIn.value);
   cliIn.value = "";
+  histAt = history.length;
 });
 document.querySelectorAll(".cli-chip").forEach((chip) => {
   chip.addEventListener("click", () => { exec(chip.dataset.cmd); cliIn.focus(); });
