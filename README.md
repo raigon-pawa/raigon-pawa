@@ -1,54 +1,71 @@
-# Hi, I'm Raigon Pawa 👋
+# Kabbo Gomes
 
-```console
-raigon@pawa:~$ whoami
-IT student who builds things nobody asked for — and occasionally things people did.
+**IT student and full-stack developer in Sydney.** I build web, mobile and desktop software, and run much of it on my own Linux servers.
 
-raigon@pawa:~$ cat status.txt
-system online · status: nominal
-```
+I also go by Raigon Pawa online. I like to understand a system from top to bottom, then make it usable for people who never open a terminal.
 
-IT student by day, self-hosting enthusiast by night. I like understanding systems
-all the way down — which is how a "quick project" becomes a QR code encoder written
-from scratch. The through-line: **build it properly, ship it, and make it usable by
-people who don't speak terminal.**
+[Portfolio](https://raigonpawa.dev/) · [LinkedIn](https://www.linkedin.com/in/kabbo-augustine-gomes-b132a1403)
 
-## ⚡ Currently running
+## Currently
 
-```console
-raigon@pawa:~$ ./currently_running.sh
-▸ saas-project  — SaaS for non-tech-savvy clients          [building]
-▸ paugai.com    — pay-as-you-go AI aggregator               [contributing]
-▸ it-degree     — the official reason I'm awake             [in progress]
-```
+- Building a SaaS product for non-technical clients
+- Contributing to [PaugAI](https://paugai.com/), a pay-as-you-go AI aggregator
+- Completing my IT degree
 
-## 🛠️ Projects
+## Selected projects
 
-| | Project | What it is | Stack |
-|:-:|---|---|---|
-| <img src="logos/silicon-river.png" alt="" width="40" height="40"> | [Silicon River](https://myrig.app/) | The social network for PC builders — post your rig, log benchmarks, get rated, and follow other builders. Web and mobile apps, a hardware catalog, and moderation that blocks slurs but tolerates swearing at your airflow | Next.js · Flutter · Supabase · Cloudflare R2 · Vercel |
-| <img src="https://raw.githubusercontent.com/raigon-pawa/NoBudget/main/docs/icon.svg" alt="" width="32" height="32"> | [NoBudget](https://github.com/raigon-pawa/NoBudget) | Personal budgeting app for Android and the web, entered by hand with no bank logins: accounts, spending, savings goals and buy-now-pay-later debts across 32 currencies, synced and usable offline. [Try it in a browser](https://nobudget.raigonpawa.dev/) | Flutter · Dart · Firebase |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raigon-pawa/tarn/main/docs/brand/logo-dark.svg"><img src="https://raw.githubusercontent.com/raigon-pawa/tarn/main/docs/brand/logo-light.svg" alt="" width="32" height="22"></picture> | [Tarn](https://github.com/raigon-pawa/tarn) | Small Proxmox-style manager for a single KVM/libvirt host on Alpine Linux: web UI, native GTK desktop app, noVNC console, snapshots and GPU passthrough with Looking Glass. [Try the live demo](https://raigon-pawa.github.io/tarn/) | Python · aiohttp · libvirt · KVM · GTK |
-| | [Codex](https://github.com/raigon-pawa/codex-bot) | Modular Discord bot with 31 slash commands: study tools, Claude-powered AI chat, music, moderation, XP levels. Runs hardened in Docker on a NAS | discord.py · Docker · Claude API · SQLite |
-| | [ModSelector](https://github.com/raigon-pawa/ModSelector) | JavaFX GUI for bulk-downloading Minecraft mods from Modrinth, with live search and SHA-512 integrity checks | Java · JavaFX · Modrinth API |
-| | [QRCodeAPI](https://github.com/raigon-pawa/QRCodeAPI) | QR code generator API written from scratch — PNG, SVG, ASCII and JSON output, rate-limited and open to anyone | Node · REST |
-| <img src="logos/paugai.svg" alt="" width="44" height="44"> | [PaugAI](https://paugai.com/) | Pay-as-you-go AI aggregator — one place for many models, priced per use. I help make it fast, fair, and friendly | AI · SaaS |
+<table>
+<tr><th width="68"></th><th width="130" align="left">Project</th><th width="460" align="left">What it is</th><th width="190" align="left">Stack</th></tr>
+<tr>
+<td width="68" align="center"><img src="logos/silicon-river.png" alt="" width="40" height="40"></td>
+<td width="130"><a href="https://myrig.app/"><b>Silicon River</b></a></td>
+<td width="460">Social network for PC builders on web and mobile, with rig posts, benchmarks, ratings and a hardware catalog.</td>
+<td width="190">Next.js · Flutter<br>Supabase · Cloudflare</td>
+</tr>
+<tr>
+<td width="68" align="center"><img src="https://raw.githubusercontent.com/raigon-pawa/claudy/main/.github/assets/logo.svg" alt="" width="40" height="40"></td>
+<td width="130"><a href="https://github.com/raigon-pawa/claudy"><b>Claudy</b></a></td>
+<td width="460">Fork of Windows Terminal built around Claude Code, with live session status, a sidebar and alerts.</td>
+<td width="190">C++ · WinUI</td>
+</tr>
+<tr>
+<td width="68" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raigon-pawa/tarn/main/docs/brand/logo-dark.svg"><img src="https://raw.githubusercontent.com/raigon-pawa/tarn/main/docs/brand/logo-light.svg" alt="" width="40"></picture></td>
+<td width="130"><a href="https://github.com/raigon-pawa/tarn"><b>Tarn</b></a></td>
+<td width="460">Virtual machine manager for a single KVM/libvirt host, with a web UI and GPU passthrough. <a href="https://raigon-pawa.github.io/tarn/">Live demo</a></td>
+<td width="190">Python · aiohttp<br>libvirt · GTK</td>
+</tr>
+<tr>
+<td width="68" align="center"><img src="https://raw.githubusercontent.com/raigon-pawa/NoBudget/main/docs/icon.svg" alt="" width="40" height="40"></td>
+<td width="130"><a href="https://github.com/raigon-pawa/NoBudget"><b>NoBudget</b></a></td>
+<td width="460">Offline-ready budgeting app for Android and the web, supporting 32 currencies. <a href="https://nobudget.raigonpawa.dev/">Try it</a></td>
+<td width="190">Flutter · Dart<br>Firebase</td>
+</tr>
+<tr>
+<td width="68" align="center"><img src="https://raw.githubusercontent.com/raigon-pawa/codex-bot/main/.github/logo.svg" alt="" width="40" height="40"></td>
+<td width="130"><a href="https://github.com/raigon-pawa/codex-bot"><b>Codex</b></a></td>
+<td width="460">Modular Discord bot with study tools, AI chat, music and moderation, self-hosted in Docker.</td>
+<td width="190">Python · discord.py<br>SQLite · Docker</td>
+</tr>
+<tr>
+<td width="68" align="center"><img src="https://raw.githubusercontent.com/raigon-pawa/ModSelector/master/.github/logo.svg" alt="" width="40" height="40"></td>
+<td width="130"><a href="https://github.com/raigon-pawa/ModSelector"><b>ModSelector</b></a></td>
+<td width="460">Desktop app for bulk-downloading Minecraft mods from Modrinth, with SHA-512 integrity checks.</td>
+<td width="190">Java · JavaFX</td>
+</tr>
+<tr>
+<td width="68" align="center"><img src="https://raw.githubusercontent.com/raigon-pawa/QRCodeAPI/main/.github/logo.svg" alt="" width="40" height="40"></td>
+<td width="130"><a href="https://github.com/raigon-pawa/QRCodeAPI"><b>QRCodeAPI</b></a></td>
+<td width="460">Public QR code API with an encoder written from scratch. Returns PNG, SVG, ASCII or JSON.</td>
+<td width="190">Node.js · REST</td>
+</tr>
+</table>
 
-## 🧩 Skills
+## Skills
 
-```console
-raigon@pawa:~$ lsmod --human-readable
-MOD-01  linux        daily driver — servers, containers, 2am rescues of systems I broke myself
-MOD-02  networking   routing, self-hosting without port-forwarding, knowing why it's always DNS
-MOD-03  programming  Python · JavaScript · Java — plus shell for everything else
-MOD-04  full-stack   REST APIs to frontends people actually enjoy — Vercel, Docker, or a NAS in the corner
-```
-
-## 📡 Open a connection
-
-- 🌐 Portfolio: [raigonpawa.dev](https://raigonpawa.dev/)
-- 💼 LinkedIn: [kabbo-augustine-gomes](https://www.linkedin.com/in/kabbo-augustine-gomes-b132a1403)
-
----
-
-<sub>© 2026 Raigon Pawa · handcrafted markdown · no frameworks were harmed</sub>
+<table>
+<tr><th width="198" align="left">Area</th><th width="650" align="left">Tools</th></tr>
+<tr><td width="198">Languages</td><td width="650">Python, JavaScript, TypeScript, Java, Dart, shell</td></tr>
+<tr><td width="198">Web and mobile</td><td width="650">Next.js, Node.js, Flutter, Supabase, Firebase</td></tr>
+<tr><td width="198">Infrastructure</td><td width="650">Linux, Docker, KVM/libvirt, Cloudflare, Vercel</td></tr>
+<tr><td width="198">Networking</td><td width="650">Routing, DNS, self-hosting</td></tr>
+</table>
