@@ -351,7 +351,38 @@ function recall(step) {
   cliIn.value = history[to] ?? draft;
   cliIn.setSelectionRange(cliIn.value.length, cliIn.value.length);
 }
+// tab completes the command name, or the directory/file after cd and cat; when several fit it
+// extends to their shared prefix, and a second press with nothing left to add lists them, like bash
+const COMMANDS = ["help", "ls", "cd", "cat", "whoami", "sudo", "xray", "synth", "unbolt", "reassemble", "clear"];
+function complete() {
+  const line = cliIn.value.toLowerCase().trimStart();
+  const words = line.split(" ");
+  if (words.length > 2) return;
+  const [name, arg] = words;
+  let head = "", word = name, pool = COMMANDS.map((c) => c + " ");
+  if (arg !== undefined) {
+    if (name !== "cd" && name !== "cat") return;
+    const dot = arg.match(/^\.?\//)?.[0] ?? ""; // "./projects" and "/projects" both name a section, as in run()
+    head = name + " " + dot;
+    word = arg.slice(dot.length);
+    pool = SECTIONS.map((s) => s + "/").concat(name === "cat" && !dot ? [".secrets"] : []);
+  }
+  const fits = pool.filter((c) => c.startsWith(word));
+  if (!fits.length) return;
+  let shared = fits[0];
+  for (const c of fits) while (!c.startsWith(shared)) shared = shared.slice(0, -1);
+  if (shared.length > word.length) cliIn.value = head + shared;
+  else if (fits.length > 1) {
+    print("$ " + line, "cmd-echo");
+    print(fits.map((c) => c.trim()).join("  "));
+    cliOut.scrollTop = cliOut.scrollHeight;
+  }
+}
 cliIn.addEventListener("keydown", (e) => {
+  if (e.key === "Tab" && cliIn.value.trim() && !e.shiftKey) {
+    e.preventDefault(); // an empty line still lets Tab move focus out of the drawer
+    return complete();
+  }
   if (e.key === "ArrowUp" || e.key === "ArrowDown") {
     e.preventDefault(); // the caret would otherwise jump to the start of the line
     return recall(e.key === "ArrowUp" ? -1 : 1);
